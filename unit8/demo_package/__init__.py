@@ -1,0 +1,1 @@
+from .temp_check import classify_temperature
